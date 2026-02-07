@@ -1,0 +1,11 @@
+export USERS_FILE=
+export INBOUNDS_FILE=
+export REPO_DIR=
+
+export VPN_IP=
+export VPN_PORT=
+export SNI_URL=
+export CLIENT_FINGERPRINT=
+export PUBLIC_KEY=
+export SHORT_ID=
+export VPN_NAME=
